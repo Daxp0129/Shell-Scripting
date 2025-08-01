@@ -1,0 +1,43 @@
+Tue Jan 28 13:57:30 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 13:57:35 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:57:40 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 13:57:46 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:57:51 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:57:56 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 13:58:01 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:58:06 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:58:49 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:58:57 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 13:59:02 IST 2025: CPU: 2% | Memory: %
+CPU usage is at 2%,exceeding the threshold of 80%!
+Tue Jan 28 13:59:07 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 13:59:12 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 13:59:18 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:59:23 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 13:59:28 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:59:34 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:59:39 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:59:44 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:59:49 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 13:59:54 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 14:00:00 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 14:00:05 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 14:00:10 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 14:00:15 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 14:00:37 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 14:00:42 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 14:00:47 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
+Tue Jan 28 14:00:52 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 14:00:57 IST 2025: CPU: 0% | Memory: %
+Tue Jan 28 14:01:03 IST 2025: CPU: 1% | Memory: %
+CPU usage is at 1%,exceeding the threshold of 80%!
